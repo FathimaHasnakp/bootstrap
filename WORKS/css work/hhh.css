@@ -1,0 +1,57 @@
+body {
+    background: url("./image/pexels-pok-rie-33563-2049422.jpg");
+    background-size:cover;
+}
+.logo{
+    display: flex;
+    padding: 10px;
+}
+.nave {
+    display: flex;
+    justify-content: right;
+    gap: 10px;
+}
+.head {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+.line {
+    width: 100px;
+    height: 4px;
+    background-color: orange;
+    margin: 20px auto;
+    border-radius: 2px;
+}
+.para{
+    display: flex;
+    justify-content: center;
+}
+
+
+.bt{
+    display: flex;
+    justify-content: center;
+}
+.button{
+    display: flex;
+    border: 10px; 
+    padding: 5px;
+    border-radius: 20px;
+    background: orangered;
+    align-items: center;
+    align-self: center;
+    align-content: center;
+}
+.center{
+    padding-top:100px ;
+
+}
+.item{
+    font-size: large;
+}
+img{
+    height: 40px;
+    width: 40px;
+}

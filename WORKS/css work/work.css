@@ -1,0 +1,17 @@
+.container{
+    background-color: blanchedalmond;
+    height: 97vh;
+}
+.main{
+    display: flex;
+    justify-content: space-between;
+}
+a{
+    text-decoration: none;
+    margin: 4px;
+    color: black;
+}
+.main2{
+    text-align: center;
+    margin-top: 15%;
+}

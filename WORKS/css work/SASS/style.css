@@ -1,0 +1,16 @@
+body {
+  font-family: Helvetica, sans-serif;
+}
+body h1 {
+  color: brown;
+}
+body .btn {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  background-color: brown;
+}
+body .btn:hover {
+  background-color: rgb(124.347826087, 31.652173913, 31.652173913);
+}/*# sourceMappingURL=style.css.map */

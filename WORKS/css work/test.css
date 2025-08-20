@@ -1,0 +1,66 @@
+.container{
+    background-image: url('./image.jpg');
+    height: 900px;
+    width: 1200px;
+    background-repeat: no-repeat;
+    background-size: contain;
+    
+
+
+}
+
+.main{
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+a{
+    text-decoration: none;
+    margin: 4px;
+    color: white;
+
+}
+
+.main2{
+    color: white;
+    text-align: start;
+}
+
+
+
+span{
+    color: red;
+}
+.hire-btn{
+    background: white;
+    color: black;
+    padding: 12px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+.buttons  .btn{
+    background: #111;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 5px;
+    margin-left: 10px;
+    margin-bottom: 15px;
+    margin-top: 4px;
+    text-decoration: none;
+}
+.buttons  .button{
+    background-color: black;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    margin-left:10px ;
+    margin-bottom: 10px;
+    margin-top: 4px;
+    text-decoration: none;
+}
+
+
+    
+
+
